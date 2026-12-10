@@ -48,6 +48,20 @@ Stdout vazio é silêncio. Um hit são no máximo três linhas e a pergunta "que
 
 Essa frase precisa estar nas instruções que o agente lê sempre. A descrição da skill sozinha não dispara depois de toda resposta.
 
+## Saída emancipatória
+
+O `glance` lê arquivos. Esta regra lê o pedido: depois de resolver, se ele tende a voltar, o agente oferece a primeira saída que servir, pra próxima vez custar menos IA ou nenhuma.
+
+1. **Total:** um comando que já existe, ou um script local que faz tudo sem IA.
+2. **Parcial:** o script faz a parte mecânica; a IA recebe um resumo curto e só decide o que é julgamento.
+3. **Nada:** pedido pontual. O agente não fala nada.
+
+No máximo três linhas, uma oferta por resposta. Script novo só é construído depois de um sim. Pra disparar, ponha isto nas instruções que o agente lê sempre:
+
+```
+Depois de resolver um pedido que tende a se repetir, mesmo sem editar arquivo, siga a seção "Saída emancipatória" da skill pytho-inator.
+```
+
 ## Comandos
 
 | Comando | O que o agente faz |

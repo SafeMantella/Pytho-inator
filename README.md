@@ -50,6 +50,20 @@ Empty stdout means silence. A hit is at most three lines and the question "do yo
 
 Wire that sentence into the project's always-on instructions. A skill description alone will not fire after every answer.
 
+## The emancipatory exit
+
+`glance` reads files. This rule reads the request: after solving it, if it is likely to come back, the agent offers the first exit that fits, so next time costs less AI or none.
+
+1. **Full:** an existing command, or a local script that does everything without AI.
+2. **Partial:** the script does the mechanical part; the AI gets a short digest and only makes the judgment calls.
+3. **Nothing:** a one-off request. The agent says nothing.
+
+At most three lines, one offer per answer. A new script is built only after a yes. To make it fire, add this to the always-on instructions:
+
+```
+After solving a request that is likely to come back, even without editing a file, follow the "Saída emancipatória" section of the pytho-inator skill.
+```
+
 ## Commands
 
 | Command | What the agent does |

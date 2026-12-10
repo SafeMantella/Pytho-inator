@@ -1,6 +1,6 @@
 ---
 name: pytho-inator
-description: Quando uma resposta terminou um trabalho repetível, sugere um CLI Python local que faz a tarefa inteira num comando. Dispara em pythonizer, pytho-inator, economizar tokens, /map-automation-opportunities e /check-skills. companions só avisa se faltam i-have-adhd, ponytail ou superpowers. Não constrói nem testa sem um sim.
+description: Quando uma resposta terminou um trabalho repetível, sugere um CLI Python local que faz a tarefa inteira num comando. Quando o pedido tende a se repetir, oferece uma saída emancipatória, total (sem IA) ou parcial (IA só no julgamento). Dispara em saída emancipatória, uso emancipatório, pythonizer, pytho-inator, economizar tokens, /map-automation-opportunities e /check-skills. companions só avisa se faltam i-have-adhd, ponytail ou superpowers. Não constrói nem testa sem um sim.
 ---
 
 <!-- pytho-inator: skip -->
@@ -27,6 +27,16 @@ Em qualquer agente, inclusive o Claude Code, rode o `glance` por conta própria 
 2. Rode o executável com `glance` nos arquivos que você criou ou editou neste turno.
 3. Stdout vazio: não escreva nada sobre isto.
 4. Se houver uma linha: no máximo 3 linhas na resposta. Um CLI, a tarefa pronta na última linha do stdout. Pergunte `Quer que eu construa esse CLI?` Não construa neste turno.
+
+## Saída emancipatória
+
+Vale pro **pedido**, não só pros arquivos que o `glance` lê. Depois de resolver, pergunte a si mesmo: isso vai voltar? Se sim, ofereça a primeira saída que servir, pra próxima vez custar menos IA ou nenhuma:
+
+1. **Total:** um comando que já existe, ou um script local que faz tudo sem IA.
+2. **Parcial:** o script coleta e prepara a parte mecânica; a IA recebe só um resumo curto e decide o que é julgamento (aprovação, voz, gosto, estratégia).
+3. **Nada:** pedido pontual. Não escreva nada sobre isto.
+
+No máximo 3 linhas: qual saída (total ou parcial), o comando, e a pergunta. Comando que já existe: só mostre. Script novo: `Quer que eu construa esse CLI?` e não construa neste turno. Uma oferta por resposta: se o `glance` também apontou, junte as duas.
 
 ## `/map-automation-opportunities`
 
